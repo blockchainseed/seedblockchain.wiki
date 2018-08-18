@@ -1,4 +1,3 @@
-## **Seed Blockchain Masternode Setup Guide**
 This guide will assist you in setting up a Seed Blockchain Masternode (MN) on a Linux Server running Ubuntu 16.04
 If you require further assistance please contact the Seed Blockchain project team @ [Seed Blockchain Discord](https://discord.gg/x4xW4uz)
 
