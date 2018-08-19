@@ -5,7 +5,7 @@ This is a collection of frequently asked questions and troubleshooting for the S
 * From the top menu, go to **_Tools > Open Wallet Configuration File_**
 * If prompted, open up the file with Notepad
 
-**1.2 Update the "seedblockchain.conf" file with the details of the MN created**
+**1.2 Update the "seedblockchain.conf" file with the text string _staking=1_**
 * Type **_staking=1_** on the next available line
 * From the top menu, go to **_File > Save_** 
 * Close the Wallet Configuration File
